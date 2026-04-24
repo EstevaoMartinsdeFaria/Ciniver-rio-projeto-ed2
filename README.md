@@ -18,10 +18,15 @@ O projeto foi desenvolvido como um Estudo Dirigido focado em desenvolvimento web
 ## Estrutura do Projeto
 
 projeto-ed2/
+
 ├── assets/          # Imagens e ícones
+
 ├── index.html       # Estrutura principal
+
 ├── style.css        # Estilização (Glassmorphism e Dark Mode)
+
 ├── script.js        # Lógica de consumo da API e exibição
+
 └── README.md        # Documentação do projeto
 
 ## Nota importante sobre a API Key
